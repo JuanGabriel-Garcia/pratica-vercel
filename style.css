@@ -1,0 +1,42 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #27aa32;
+}
+
+.contador-container {
+    text-align: center;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 1rem;
+}
+
+#contador-display {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+
+.botoes button {
+    font-size: 2rem;
+    padding: 0.5rem 1.5rem;
+    margin: 0 0.5rem;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #eee;
+    transition: background-color 0.3s;
+}
+
+.botoes button:hover {
+    background-color: #ddd;
+}
